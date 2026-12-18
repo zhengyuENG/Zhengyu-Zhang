@@ -59,13 +59,27 @@ Course: ECSE 428
   real and complex numbers.
 - Applied test-driven development using PyTest.
 
-### Fashion Market E-Commerce Platform
+### Online Fashion Store Platform — ECSE 321
 
-Course: ECSE 321
+**Role:** Software Developer & Documentation Lead
 
-- Developed backend services using Java and Spring Boot.
-- Designed REST APIs and PostgreSQL database models.
-- Implemented automated integration tests.
+**Period:** January 2026 – April 2026
+
+A full-stack e-commerce platform supporting product browsing,
+shopping carts, order management, and customer loyalty programs.
+
+**My Contributions:**
+- Implemented and tested the backend repository layer.
+- Added and refined JPA annotations for database entities.
+- Developed shopping cart integration tests.
+- Designed shopping cart UI and enhanced checkout functionality.
+- Contributed to requirements modeling and use-case specifications.
+- Led project documentation and prepared meeting minutes.
+
+**Technologies:** Java, Spring Boot, Spring Data JPA,
+PostgreSQL, REST APIs, Vue.js, JUnit, Gradle, Git
+
+[View Project Repository](https://github.com/McGill-ECSE321-W26/ecse321-project-06)
 
 ### Speech Signal Analysis
 
